@@ -1,2 +1,1 @@
-# Cybersecurity-notes
-Notes
+fuck yoiu
